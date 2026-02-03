@@ -1,0 +1,5 @@
+services:
+  sisal_cleanusers.commands:
+    class: \Drupal\sisal_cleanusers\Commands\CleanUsers
+    tags:
+      - { name: drush.command }
